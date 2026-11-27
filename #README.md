@@ -29,5 +29,5 @@ El diseño utiliza colores, bordes redondeados, imágenes y botones. Los product
 
 ## Captura de pantalla de la página
 
-![Catálogo de productos](Capturadepantalla.png)
+![Catálogo de productos](Capturadepantalla..png)
 
